@@ -26,11 +26,12 @@ flowchart TD
     end
     C --> D["Runtime adapter"]
     subgraph Framework["Microsoft Agent Framework"]
-        D --> E["Workflow graph and runner"]
+        E["Workflow graph and runner"]
         E --> F["Agent and function executors"]
         E --> G["Edges and conditions"]
         E --> H["State and execution events"]
     end
+    D --> E
     F --> I["Model clients"]
     F --> J["Authorized tools and MCP"]
     H --> K["Application diagnostics"]
@@ -81,7 +82,11 @@ A published customer-service workflow invokes an agent to classify a request, ro
 - [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/)
 - [Agent concepts](https://learn.microsoft.com/en-us/agent-framework/concepts/agents/)
 - [Workflow concepts](https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/)
-- [Workflow capabilities](https://learn.microsoft.com/en-us/agent-framework/user-guide/workflows/core-concepts/overview)
+- [Workflow capabilities](https://learn.microsoft.com/en-us/agent-framework/workflows/)
+
+## Related portfolio studies
+
+[Browse the engineering knowledge base and related architecture studies](https://github.com/dperezm92/agentic-engineering-knowledge-base).
 
 ---
 
